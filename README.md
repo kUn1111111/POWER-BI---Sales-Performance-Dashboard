@@ -52,13 +52,18 @@ Combine the following tables to create the view:
 > **Replace the image paths below (`/screenshots/...`) with the actual paths of your uploaded screenshots in the repository.**
 
 ### KPI Cards Example  
-![KPI Cards](screenshots/kpi_cards.png)
+![KPI Cards] (https://bit.ly/POWER-BI_KPIDiscount)
 
 ### Monthly Sales Trend  
-![Monthly Sales Trend](screenshots/monthly_sales_trend.png)
+![Monthly Sales Trend] (https://bit.ly/POWER-BI_ProfitLine_Chart)
 
 ### Sales by Region Map  
-![Sales by Region Map](screenshots/sales_by_region_map.png)
+![Sales by Region Map] (https://bit.ly/POWER-BI_Map)
+
+### Dashboard Overview
+![Dashboard Overview] (https://bit.ly/POWER-BI_DashboardOverview)
+
+
 
 ---
 
